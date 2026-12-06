@@ -1,0 +1,266 @@
+{
+  "B": 10000,
+  "semente": 20261118,
+  "cenarios": {
+    "principal": {
+      "dimensoes": [
+        "supressao",
+        "reavaliacao",
+        "acusacao",
+        "baixa_expressao",
+        "baixo_consenso",
+        "culpa_vergonha",
+        "desconexao_valores",
+        "descontrole",
+        "duracao",
+        "entorpecimento",
+        "incompreensibilidade",
+        "invalidacao",
+        "nao_aceitacao",
+        "racionalidade",
+        "visao_simplista",
+        "ruminacao",
+        "NonAcceptance",
+        "Goals",
+        "Impulse",
+        "Awareness",
+        "Strategies",
+        "Clarity"
+      ],
+      "observada": [
+        0.2115522626198163,
+        0.11926017304491016
+      ],
+      "ordem_vetores": [
+        "G2",
+        "G3",
+        "C2",
+        "C3"
+      ],
+      "recontagem": {
+        "G2": {
+          "b": 132,
+          "p": 0.013298670132986702,
+          "P95": 0.20420375192263357,
+          "IC95": [
+            0.011055729059488966,
+            0.015634266503412497
+          ]
+        },
+        "G3": {
+          "b": 2608,
+          "p": 0.2608739126087391,
+          "P95": 0.12870122369650006,
+          "IC95": [
+            0.2522150103692816,
+            0.26952449755002034
+          ]
+        },
+        "C2": {
+          "b": 1455,
+          "p": 0.14558544145585442,
+          "P95": 0.21916897340206382,
+          "IC95": [
+            0.13864305106678054,
+            0.15256408803568275
+          ]
+        },
+        "C3": {
+          "b": 5277,
+          "p": 0.5277472252774722,
+          "P95": 0.13411237454962963,
+          "IC95": [
+            0.517858356686014,
+            0.5375255027296206
+          ]
+        }
+      }
+    },
+    "C6a": {
+      "dimensoes": [
+        "supressao",
+        "reavaliacao",
+        "baixo_consenso",
+        "culpa_vergonha",
+        "descontrole",
+        "incompreensibilidade",
+        "invalidacao",
+        "racionalidade",
+        "visao_simplista",
+        "ruminacao",
+        "NonAcceptance",
+        "Goals",
+        "Impulse",
+        "Awareness",
+        "Strategies",
+        "Clarity"
+      ],
+      "observada": [
+        0.25831310702425175,
+        0.1401008403616023
+      ],
+      "ordem_vetores": [
+        "C2",
+        "C3"
+      ],
+      "recontagem": {
+        "C2": {
+          "b": 209,
+          "p": 0.020997900209979003,
+          "P95": 0.25276003048174384,
+          "IC95": [
+            0.01818648698401364,
+            0.023897299945367857
+          ]
+        },
+        "C3": {
+          "b": 6354,
+          "p": 0.6354364563543645,
+          "P95": 0.1599148530487121,
+          "IC95": [
+            0.6258779937902519,
+            0.6448430899699592
+          ]
+        }
+      }
+    },
+    "C6b": {
+      "dimensoes": [
+        "supressao",
+        "reavaliacao",
+        "NonAcceptance",
+        "Goals",
+        "Impulse",
+        "Awareness",
+        "Strategies",
+        "Clarity",
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5"
+      ],
+      "observada": [
+        0.2549502935112045,
+        0.13204415475778924
+      ],
+      "ordem_vetores": [
+        "C2",
+        "C3"
+      ],
+      "recontagem": {
+        "C2": {
+          "b": 354,
+          "p": 0.0354964503549645,
+          "P95": 0.2525154804285518,
+          "IC95": [
+            0.03186407099442996,
+            0.03920971699753067
+          ]
+        },
+        "C3": {
+          "b": 8835,
+          "p": 0.8835116488351165,
+          "P95": 0.15994380348794773,
+          "IC95": [
+            0.8770500197503125,
+            0.889725686769883
+          ]
+        }
+      }
+    },
+    "C6c": {
+      "dimensoes": [
+        "supressao",
+        "reavaliacao",
+        "NonAcceptance",
+        "Goals",
+        "Impulse",
+        "Awareness",
+        "Strategies",
+        "Clarity"
+      ],
+      "observada": [
+        0.31705803594233345,
+        0.1788015187204112
+      ],
+      "ordem_vetores": [
+        "C2",
+        "C3"
+      ],
+      "recontagem": {
+        "C2": {
+          "b": 119,
+          "p": 0.011998800119988001,
+          "P95": 0.30603541023295733,
+          "IC95": [
+            0.009867770405247432,
+            0.014223426975849081
+          ]
+        },
+        "C3": {
+          "b": 6522,
+          "p": 0.6522347765223477,
+          "P95": 0.20493908349769335,
+          "IC95": [
+            0.6427719625598202,
+            0.66153932299949
+          ]
+        }
+      }
+    },
+    "C6d": {
+      "dimensoes": [
+        "supressao",
+        "reavaliacao",
+        "acusacao",
+        "baixa_expressao",
+        "baixo_consenso",
+        "culpa_vergonha",
+        "desconexao_valores",
+        "descontrole",
+        "entorpecimento",
+        "incompreensibilidade",
+        "invalidacao",
+        "nao_aceitacao",
+        "racionalidade",
+        "visao_simplista",
+        "ruminacao",
+        "NonAcceptance",
+        "Goals",
+        "Impulse",
+        "Awareness",
+        "Strategies",
+        "Clarity"
+      ],
+      "observada": [
+        0.21655380660762377,
+        0.1205194912791118
+      ],
+      "ordem_vetores": [
+        "C2",
+        "C3"
+      ],
+      "recontagem": {
+        "C2": {
+          "b": 1568,
+          "p": 0.1568843115688431,
+          "P95": 0.22488416495624033,
+          "IC95": [
+            0.14972403835152134,
+            0.1640764407374113
+          ]
+        },
+        "C3": {
+          "b": 6515,
+          "p": 0.6515348465153484,
+          "P95": 0.13840528237549501,
+          "IC95": [
+            0.6420677945920447,
+            0.6608438992742846
+          ]
+        }
+      }
+    }
+  }
+}
