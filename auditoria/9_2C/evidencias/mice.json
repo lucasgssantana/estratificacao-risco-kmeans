@@ -1,0 +1,162 @@
+{
+  "ambiente": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scipy": "1.17.0",
+    "scikit_learn": "1.8.0"
+  },
+  "entradas_SHA256": {
+    "BANCO_DE_DADOS_REFORMADO.csv": "3761dc976b14c655cc7afa75dcea4f33f6c7a44cb6d06e425c7c8f8e109b1340",
+    "USP.CSV": "3a96d5179635581308c35e545afe57282a387333a17e4943f3bb90317bb1e0dd",
+    "BASE_ANONIMIZADA_n238_v2_faixas.csv": "b793b1ab4494237c16a53517e7f2ca76acb5290875636df85aeb2ee048f0f505",
+    "pipeline_final.py": "5cbfe9ec4d2d8fefbf8ab2f772af114b8b3b1ed96e6ce95be3192e50d29fa663",
+    "D22_scored.csv": "4da0a46b002706645024b347e4c098cad5c0ac935fbd596e718b19be98c7a3c4"
+  },
+  "fluxo": {
+    "linhas_reformado": 957,
+    "uniao_ids": 265,
+    "historicos": 242,
+    "historicos_validos": 241,
+    "exclusivos_usp": 23,
+    "exclusivos_elegiveis": 22,
+    "pool_MICE": 263,
+    "completos_comuns": 238
+  },
+  "parametros": {
+    "itens_imputados": 74,
+    "DASS_na_imputacao": false,
+    "imputador": "BayesianRidge",
+    "iteracoes": 10,
+    "posterior": true,
+    "sementes_imputacao": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "semente_kmeans": 42,
+    "n_init_kmeans": 10,
+    "arredondar_itens_imputados": false
+  },
+  "MICE_por_imputacao": [
+    {
+      "semente_imputacao": 0,
+      "K2": 1.0,
+      "K3": 0.8985936946069091
+    },
+    {
+      "semente_imputacao": 1,
+      "K2": 0.9336017413834741,
+      "K3": 0.9472276824791652
+    },
+    {
+      "semente_imputacao": 2,
+      "K2": 0.9499904190567621,
+      "K3": 0.9495646711479809
+    },
+    {
+      "semente_imputacao": 3,
+      "K2": 0.8537636171796634,
+      "K3": 0.8517676525198536
+    },
+    {
+      "semente_imputacao": 4,
+      "K2": 0.8382165132030629,
+      "K3": 0.825074728672092
+    }
+  ],
+  "MICE_resumo": {
+    "K2": {
+      "media": 0.9151144581645927,
+      "dp_amostral": 0.06789861399638893,
+      "minimo": 0.8382165132030629,
+      "maximo": 1.0
+    },
+    "K3": {
+      "media": 0.8944456858852001,
+      "dp_amostral": 0.05584575165980818,
+      "minimo": 0.825074728672092,
+      "maximo": 0.9495646711479809
+    }
+  },
+  "teste_ordem": [
+    {
+      "ordem": "anonimizada",
+      "K": 2,
+      "tamanhos_ordenados_DERS": [
+        135,
+        103
+      ],
+      "silhueta": 0.21155226261981624,
+      "CH": 77.63782677758421,
+      "DB": 1.696708397969383,
+      "ARI_vs_depositada": 1.0
+    },
+    {
+      "ordem": "anonimizada",
+      "K": 3,
+      "tamanhos_ordenados_DERS": [
+        91,
+        88,
+        59
+      ],
+      "silhueta": 0.11926017304491017,
+      "CH": 52.88100438973849,
+      "DB": 2.273852038074558,
+      "ARI_vs_depositada": 0.9884833334541598
+    },
+    {
+      "ordem": "anonimizada",
+      "K": 4,
+      "tamanhos_ordenados_DERS": [
+        78,
+        39,
+        64,
+        57
+      ],
+      "silhueta": 0.10687387467211347,
+      "CH": 40.318453495165066,
+      "DB": 2.518860588587857
+    },
+    {
+      "ordem": "historica",
+      "K": 2,
+      "tamanhos_ordenados_DERS": [
+        135,
+        103
+      ],
+      "silhueta": 0.21155226261981624,
+      "CH": 77.63782677758421,
+      "DB": 1.6967083979693829,
+      "ARI_vs_depositada": 1.0
+    },
+    {
+      "ordem": "historica",
+      "K": 3,
+      "tamanhos_ordenados_DERS": [
+        91,
+        87,
+        60
+      ],
+      "silhueta": 0.11801162544476859,
+      "CH": 52.848156110683036,
+      "DB": 2.2813611475216997,
+      "ARI_vs_depositada": 1.0
+    },
+    {
+      "ordem": "historica",
+      "K": 4,
+      "tamanhos_ordenados_DERS": [
+        80,
+        42,
+        56,
+        60
+      ],
+      "silhueta": 0.1060795842321567,
+      "CH": 39.97404314604107,
+      "DB": 2.4545406786834976
+    }
+  ]
+}

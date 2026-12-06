@@ -1,0 +1,202 @@
+{
+  "DERS_REV": [
+    1,
+    2,
+    6,
+    7,
+    8,
+    10,
+    17,
+    20,
+    22,
+    24,
+    34
+  ],
+  "DERS_MAP": {
+    "NonAcceptance": [
+      11,
+      12,
+      21,
+      23,
+      25,
+      29
+    ],
+    "Goals": [
+      13,
+      18,
+      20,
+      26,
+      33
+    ],
+    "Impulse": [
+      3,
+      14,
+      19,
+      24,
+      27,
+      32
+    ],
+    "Awareness": [
+      2,
+      6,
+      8,
+      10,
+      17,
+      34
+    ],
+    "Strategies": [
+      15,
+      16,
+      22,
+      28,
+      30,
+      31,
+      35,
+      36
+    ],
+    "Clarity": [
+      1,
+      4,
+      5,
+      7,
+      9
+    ]
+  },
+  "LESS_REV": [
+    4,
+    6,
+    14,
+    15,
+    19,
+    24,
+    25,
+    26
+  ],
+  "LESS_MAP": {
+    "acusacao": [
+      8,
+      21
+    ],
+    "baixa_expressao": [
+      4,
+      15
+    ],
+    "baixo_consenso": [
+      1,
+      25
+    ],
+    "culpa_vergonha": [
+      2,
+      10
+    ],
+    "desconexao_valores": [
+      14,
+      26
+    ],
+    "descontrole": [
+      5,
+      17
+    ],
+    "duracao": [
+      9,
+      19
+    ],
+    "entorpecimento": [
+      11,
+      20
+    ],
+    "incompreensibilidade": [
+      3,
+      7
+    ],
+    "invalidacao": [
+      6,
+      12
+    ],
+    "nao_aceitacao": [
+      24,
+      18
+    ],
+    "racionalidade": [
+      13,
+      27
+    ],
+    "visao_simplista": [
+      23,
+      28
+    ],
+    "ruminacao": [
+      22,
+      16
+    ]
+  },
+  "EQR_MAP": {
+    "reavaliacao": [
+      1,
+      3,
+      5,
+      7,
+      8,
+      10
+    ],
+    "supressao": [
+      2,
+      4,
+      6,
+      9
+    ]
+  },
+  "DASS_MAP": {
+    "depressao": [
+      3,
+      5,
+      10,
+      13,
+      16,
+      17,
+      21
+    ],
+    "ansiedade": [
+      2,
+      4,
+      7,
+      9,
+      15,
+      19,
+      20
+    ],
+    "estresse": [
+      1,
+      6,
+      8,
+      11,
+      12,
+      14,
+      18
+    ]
+  },
+  "DIMS22": [
+    "supressao",
+    "reavaliacao",
+    "acusacao",
+    "baixa_expressao",
+    "baixo_consenso",
+    "culpa_vergonha",
+    "desconexao_valores",
+    "descontrole",
+    "duracao",
+    "entorpecimento",
+    "incompreensibilidade",
+    "invalidacao",
+    "nao_aceitacao",
+    "racionalidade",
+    "visao_simplista",
+    "ruminacao",
+    "NonAcceptance",
+    "Goals",
+    "Impulse",
+    "Awareness",
+    "Strategies",
+    "Clarity"
+  ]
+}

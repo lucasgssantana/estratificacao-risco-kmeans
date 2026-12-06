@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+/outputs/9_2C/
+/dados_privados/
+BASE_ANONIMIZADA_n238_v2_faixas.csv
+D22_scored.csv
+scored_238.csv
+Z.npy
+BANCO_DE_DADOS_REFORMADO.csv
+USP.CSV
