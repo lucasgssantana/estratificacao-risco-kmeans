@@ -11,6 +11,7 @@
   "evidencias/centroids_k3.csv": "e43d277537350a2cff29d032d185b996314200fb9082c8576333696b8b1cd41e",
   "evidencias/chaves.json": "69e98b36423c813ddbde13e0a3e62a4b7e7c5108b75bb61355812c74d5956882",
   "evidencias/complementos.json": "8162394d5e52e0bc46718cd091290725c228e94708b97eb3513de9dfa76eb5ef",
+  "evidencias/conferencia_da_execucao.json": "027561ce64b5948807d5799f4f1fdcaa768e3a695929291ebe3618826af56225",
   "evidencias/controle_r5.json": "e7d52c97c8137af1e93e15f93e6dffccc86a20b50d64704dad961251c9fafcb6",
   "evidencias/controle_r51.json": "c88556d37954166a66c6f06828a9e612a960620739486d658fc8b14963335ab0",
   "evidencias/fontes_privadas_sha256.json": "da79cfea38f6ad878648c6828bfe310228c1ce1fb3858408e2d350e999a3781b",
@@ -31,5 +32,6 @@
   "evidencias/rf.json": "f562be92ed772d9a628ecc896733a6bb07928b808075b23e8422039d97b81df2",
   "evidencias/simulacoes.json": "66ed34f071c32ad4d4754f9ce16e9d767469682437657370b26e1930a3cf9d79",
   "referencia/lpa_gmm_K1a5.csv": "a3bd8ffcd44ccef9ead30c7ae6d34e9c7a5fe06223c799e9885c324969682076",
-  "referencia/polychoric.csv": "ccea96aa1b14cc9a134fcf62c0fd92f9c6d1982e9b059a5641bf5efb7b360ea2"
+  "referencia/polychoric.csv": "ccea96aa1b14cc9a134fcf62c0fd92f9c6d1982e9b059a5641bf5efb7b360ea2",
+  "referencia/sensibilidades_C6_arquivadas.csv": "cc033ec954f88d9269992b22ef470497e153f95935c0a962b67cd3a3cf7513a2"
 }

@@ -78,6 +78,16 @@ def conferir_nulos(pasta_nova=None):
             medidas = {"b": b, "p": (b + 1) / (len(vetor) + 1), "P95": float(np.quantile(vetor, .95)),
                        "IC95": [intervalo.low, intervalo.high]}
             comparar(caso["recontagem"][codigo], medidas, f"{nome}/{codigo}", 1e-10)
+    # Os vetores antigos de C6 não estão disponíveis. Confrontamos as decisões com a tabela arquivada.
+    with (PASTA / "referencia/sensibilidades_C6_arquivadas.csv").open(encoding="utf-8", newline="") as fonte:
+        historico = list(csv.DictReader(fonte))
+    combinacoes = {(linha["cenario"], linha["K"]) for linha in historico}
+    esperadas = {(c, k) for c in ("C6a", "C6b", "C6c", "C6d") for k in ("2", "3")}
+    exigir(len(historico) == 8 and combinacoes == esperadas, "Tabela histórica C6 incompleta")
+    for linha in historico:
+        p_arquivado = (int(linha["excedencias_tabela_historica"]) + 1) / (int(linha["B"]) + 1)
+        novo = resumo["cenarios"][linha["cenario"]]["recontagem"]["C" + linha["K"]]["p"]
+        exigir((p_arquivado < .05) == (novo < .05), "A decisão nominal diverge da tabela histórica.")
     return maior_diferenca
 
 

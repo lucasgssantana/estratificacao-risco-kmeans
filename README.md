@@ -42,10 +42,10 @@ Para refazer as análises desde as respostas, o pesquisador autorizado deve reun
 python auditoria/9_2C/reproduzir.py recalcular --dados "CAMINHO_DAS_SEIS_FONTES" --jobs 4
 ```
 
-Os resultados ficam em `outputs/9_2C/`. A opção `--saida` permite indicar outra pasta nova. Os dados individuais permanecem sob acesso dos responsáveis pela pesquisa.
+Os resultados ficam em `outputs/9_2C/`. A opção `--saida` permite indicar outra pasta nova. Os dados individuais permanecem sob acesso dos responsáveis pela pesquisa. [Registro da execução com as seis fontes](auditoria/9_2C/evidencias/conferencia_da_execucao.json)
 
 ## Alcance da reprodução
 
-- Os quatro vetores da análise principal correspondem às distribuições arquivadas. Os oito vetores de C6 documentam a **nova execução**. As oito decisões a 5% coincidem com a tabela histórica. As contagens diferem e os vetores históricos de C6 permanecem indisponíveis.
+- Os quatro vetores da análise principal correspondem às distribuições arquivadas. Os oito vetores de C6 documentam a **nova execução**. As oito decisões a 5% coincidem com a tabela histórica. As contagens diferem e os vetores históricos de C6 permanecem indisponíveis. [Contagens históricas para comparação](auditoria/9_2C/referencia/sensibilidades_C6_arquivadas.csv)
 - O novo ajuste de Random Forest gerou o ranking agregado dos 74 itens. A reprodução ponto a ponto da Figura 5 da rodada R4 depende do ajuste histórico. [Métricas e ranking do modelo reestimado](auditoria/9_2C/evidencias/rf.json)
 - As análises históricas do TCC e do primeiro manuscrito continuam em `src/`. A rotina `src/pipeline_paper.py` usa 1.000 réplicas e a configuração antiga dos nulos. O BLRT pertence àquela investigação. O comando `recalcular` acima executa o protocolo da 9.2C.
