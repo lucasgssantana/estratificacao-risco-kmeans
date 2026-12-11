@@ -1,0 +1,619 @@
+{
+  "main_22": {
+    "grid": [
+      {
+        "covariance": "spherical",
+        "K": 1,
+        "BIC": 14984.986545216396,
+        "smallest_class": 238,
+        "converged": true
+      },
+      {
+        "covariance": "spherical",
+        "K": 2,
+        "BIC": 13895.320106900816,
+        "smallest_class": 107,
+        "converged": true,
+        "ARI_vs_kmeans": 0.8695065309650785
+      },
+      {
+        "covariance": "spherical",
+        "K": 3,
+        "BIC": 13754.225609501798,
+        "smallest_class": 60,
+        "converged": true,
+        "ARI_vs_kmeans": 0.8080435095231056
+      },
+      {
+        "covariance": "spherical",
+        "K": 4,
+        "BIC": 13777.512120466485,
+        "smallest_class": 37,
+        "converged": true
+      },
+      {
+        "covariance": "spherical",
+        "K": 5,
+        "BIC": 13796.859903994575,
+        "smallest_class": 27,
+        "converged": true
+      },
+      {
+        "covariance": "diag",
+        "K": 1,
+        "BIC": 15099.904229363496,
+        "smallest_class": 238,
+        "converged": true
+      },
+      {
+        "covariance": "diag",
+        "K": 2,
+        "BIC": 13858.349160318017,
+        "smallest_class": 95,
+        "converged": true,
+        "ARI_vs_kmeans": 0.8075818257042575
+      },
+      {
+        "covariance": "diag",
+        "K": 3,
+        "BIC": 13678.172865651233,
+        "smallest_class": 69,
+        "converged": true,
+        "ARI_vs_kmeans": 0.620372339183199
+      },
+      {
+        "covariance": "diag",
+        "K": 4,
+        "BIC": 13581.062071492113,
+        "smallest_class": 4,
+        "converged": true
+      },
+      {
+        "covariance": "diag",
+        "K": 5,
+        "BIC": 13646.331951851578,
+        "smallest_class": 27,
+        "converged": true
+      },
+      {
+        "covariance": "tied",
+        "K": 1,
+        "BIC": 13867.832800153134,
+        "smallest_class": 238,
+        "converged": true
+      },
+      {
+        "covariance": "tied",
+        "K": 2,
+        "BIC": 13906.363377603977,
+        "smallest_class": 74,
+        "converged": true,
+        "ARI_vs_kmeans": 0.4951723904520179
+      },
+      {
+        "covariance": "tied",
+        "K": 3,
+        "BIC": 13967.097745663705,
+        "smallest_class": 63,
+        "converged": true,
+        "ARI_vs_kmeans": 0.4630187706293729
+      },
+      {
+        "covariance": "tied",
+        "K": 4,
+        "BIC": 14023.458864757262,
+        "smallest_class": 36,
+        "converged": true
+      },
+      {
+        "covariance": "tied",
+        "K": 5,
+        "BIC": 14079.801132352823,
+        "smallest_class": 30,
+        "converged": true
+      },
+      {
+        "covariance": "full",
+        "K": 1,
+        "BIC": 13867.832800153132,
+        "smallest_class": 238,
+        "converged": true
+      },
+      {
+        "covariance": "full",
+        "K": 2,
+        "BIC": 14785.661394545197,
+        "smallest_class": 110,
+        "converged": true,
+        "ARI_vs_kmeans": 0.5959918420634467
+      },
+      {
+        "covariance": "full",
+        "K": 3,
+        "BIC": 15819.912463389363,
+        "smallest_class": 60,
+        "converged": true,
+        "ARI_vs_kmeans": 0.6524398567831661
+      },
+      {
+        "covariance": "full",
+        "K": 4,
+        "BIC": 16290.727031728882,
+        "smallest_class": 4,
+        "converged": true
+      },
+      {
+        "covariance": "full",
+        "K": 5,
+        "BIC": 16636.17882366704,
+        "smallest_class": 12,
+        "converged": true
+      }
+    ],
+    "best": {
+      "spherical": {
+        "K": 3,
+        "BIC": 13754.225609501798,
+        "smallest_class": 60
+      },
+      "diag": {
+        "K": 4,
+        "BIC": 13581.062071492113,
+        "smallest_class": 4
+      },
+      "tied": {
+        "K": 1,
+        "BIC": 13867.832800153134,
+        "smallest_class": 238
+      },
+      "full": {
+        "K": 1,
+        "BIC": 13867.832800153132,
+        "smallest_class": 238
+      }
+    }
+  },
+  "scenarios": {
+    "alpha_ge_050_16": {
+      "dimensions": 16,
+      "kmeans": {
+        "2": {
+          "sizes": [
+            147,
+            91
+          ],
+          "silhouette": 0.25831310702425175,
+          "ARI_vs_main": 0.8075422478366432
+        },
+        "3": {
+          "sizes": [
+            80,
+            86,
+            72
+          ],
+          "silhouette": 0.1401008403616023,
+          "ARI_vs_main": 0.703955358553568
+        }
+      },
+      "best_bic": {
+        "spherical": {
+          "K": 3,
+          "BIC": [
+            10899.664489376662,
+            9956.696414766791,
+            9816.88956107493,
+            9836.647395292772,
+            9859.759950551996
+          ]
+        },
+        "diag": {
+          "K": 4,
+          "BIC": [
+            10981.748549481734,
+            9872.575014806052,
+            9676.790444729522,
+            9626.783761867404,
+            9785.988515854897
+          ]
+        },
+        "tied": {
+          "K": 1,
+          "BIC": [
+            9799.081914407598,
+            9815.489774258394,
+            9830.263618205385,
+            9890.788599470832,
+            9934.336724960116
+          ]
+        },
+        "full": {
+          "K": 1,
+          "BIC": [
+            9799.081914407596,
+            10255.416276008615,
+            10726.133471003794,
+            11358.513965279524,
+            11917.827425636962
+          ]
+        }
+      }
+    },
+    "less_factors_13": {
+      "dimensions": 13,
+      "kmeans": {
+        "2": {
+          "sizes": [
+            146,
+            92
+          ],
+          "silhouette": 0.2549502935112045,
+          "ARI_vs_main": 0.7626341558788083
+        },
+        "3": {
+          "sizes": [
+            83,
+            87,
+            68
+          ],
+          "silhouette": 0.13204415475778924,
+          "ARI_vs_main": 0.6868211209117772
+        }
+      },
+      "best_bic": {
+        "spherical": {
+          "K": 4,
+          "BIC": [
+            8857.003448369853,
+            8165.844760491335,
+            8105.900171384488,
+            8083.176418192442,
+            8106.679432868433
+          ]
+        },
+        "diag": {
+          "K": 3,
+          "BIC": [
+            8922.67069645391,
+            8123.238834445745,
+            7977.264360118427,
+            8032.047310677353,
+            8091.7650768545245
+          ]
+        },
+        "tied": {
+          "K": 1,
+          "BIC": [
+            7958.726824117591,
+            7965.11237861609,
+            7985.628297877667,
+            8005.776545870254,
+            8048.117750410116
+          ]
+        },
+        "full": {
+          "K": 1,
+          "BIC": [
+            7958.7268241175925,
+            8289.163725713981,
+            8618.074566074698,
+            8978.382946123475,
+            9360.200345460598
+          ]
+        }
+      }
+    },
+    "ders_erq_8": {
+      "dimensions": 8,
+      "kmeans": {
+        "2": {
+          "sizes": [
+            148,
+            90
+          ],
+          "silhouette": 0.31705803594233345,
+          "ARI_vs_main": 0.6490570681154931
+        },
+        "3": {
+          "sizes": [
+            84,
+            85,
+            69
+          ],
+          "silhouette": 0.1788015187204112,
+          "ARI_vs_main": 0.48496153258517616
+        }
+      },
+      "best_bic": {
+        "spherical": {
+          "K": 4,
+          "BIC": [
+            5452.568380025168,
+            4945.1981631678955,
+            4907.841906930369,
+            4906.708207560898,
+            4909.580325723196
+          ]
+        },
+        "diag": {
+          "K": 3,
+          "BIC": [
+            5490.874274740869,
+            4909.870299904731,
+            4823.428302296852,
+            4831.137331012918,
+            4842.722889978141
+          ]
+        },
+        "tied": {
+          "K": 2,
+          "BIC": [
+            4875.316158445013,
+            4864.944243460919,
+            4865.225637701258,
+            4887.175675463895,
+            4909.592626704808
+          ]
+        },
+        "full": {
+          "K": 1,
+          "BIC": [
+            4875.316158445013,
+            4956.3017419116395,
+            5115.589760525823,
+            5223.445021909815,
+            5374.433806577635
+          ]
+        }
+      }
+    },
+    "without_duration_21": {
+      "dimensions": 21,
+      "kmeans": {
+        "2": {
+          "sizes": [
+            135,
+            103
+          ],
+          "silhouette": 0.21655380660762377,
+          "ARI_vs_main": 0.9665218828743635
+        },
+        "3": {
+          "sizes": [
+            86,
+            85,
+            67
+          ],
+          "silhouette": 0.1205194912791118,
+          "ARI_vs_main": 0.8461589854739009
+        }
+      },
+      "best_bic": {
+        "spherical": {
+          "K": 5,
+          "BIC": [
+            14304.099557721349,
+            13240.595087645623,
+            13095.378166348632,
+            13110.3617819038,
+            13020.80397821937
+          ]
+        },
+        "diag": {
+          "K": 3,
+          "BIC": [
+            14413.544971194779,
+            13199.36493583093,
+            13000.300839116144,
+            13047.035972382513,
+            13069.70664289944
+          ]
+        },
+        "tied": {
+          "K": 1,
+          "BIC": [
+            13134.097882912612,
+            13163.190069109489,
+            13232.127379673246,
+            13248.400736819665,
+            13338.502346610487
+          ]
+        },
+        "full": {
+          "K": 1,
+          "BIC": [
+            13134.097882912612,
+            13951.487019244189,
+            14879.429459663588,
+            15885.40462683844,
+            16532.322632559837
+          ]
+        }
+      }
+    }
+  },
+  "less_total_9": {
+    "kmeans": {
+      "2": {
+        "sizes": [
+          147,
+          91
+        ],
+        "silhouette": 0.31653914683050527,
+        "ARI_vs_main": 0.6627731422270385
+      },
+      "3": {
+        "sizes": [
+          85,
+          88,
+          65
+        ],
+        "silhouette": 0.18361487343220295,
+        "ARI_vs_main": 0.5922995167321059
+      }
+    },
+    "grid": [
+      {
+        "covariance": "spherical",
+        "K": 1,
+        "BIC": 6133.455393694105,
+        "smallest_class": 238,
+        "converged": true
+      },
+      {
+        "covariance": "spherical",
+        "K": 2,
+        "BIC": 5506.197412312268,
+        "smallest_class": 92,
+        "converged": true
+      },
+      {
+        "covariance": "spherical",
+        "K": 3,
+        "BIC": 5432.544148154943,
+        "smallest_class": 65,
+        "converged": true
+      },
+      {
+        "covariance": "spherical",
+        "K": 4,
+        "BIC": 5427.197697407229,
+        "smallest_class": 19,
+        "converged": true
+      },
+      {
+        "covariance": "spherical",
+        "K": 5,
+        "BIC": 5427.365942894676,
+        "smallest_class": 20,
+        "converged": true
+      },
+      {
+        "covariance": "diag",
+        "K": 1,
+        "BIC": 6177.233559083476,
+        "smallest_class": 238,
+        "converged": true
+      },
+      {
+        "covariance": "diag",
+        "K": 2,
+        "BIC": 5477.40603214317,
+        "smallest_class": 97,
+        "converged": true
+      },
+      {
+        "covariance": "diag",
+        "K": 3,
+        "BIC": 5346.382972760681,
+        "smallest_class": 53,
+        "converged": true
+      },
+      {
+        "covariance": "diag",
+        "K": 4,
+        "BIC": 5351.613464946812,
+        "smallest_class": 47,
+        "converged": true
+      },
+      {
+        "covariance": "diag",
+        "K": 5,
+        "BIC": 5391.844900641246,
+        "smallest_class": 26,
+        "converged": true
+      },
+      {
+        "covariance": "tied",
+        "K": 1,
+        "BIC": 5373.7655738180365,
+        "smallest_class": 238,
+        "converged": true
+      },
+      {
+        "covariance": "tied",
+        "K": 2,
+        "BIC": 5367.866147596454,
+        "smallest_class": 70,
+        "converged": true
+      },
+      {
+        "covariance": "tied",
+        "K": 3,
+        "BIC": 5364.491172037155,
+        "smallest_class": 77,
+        "converged": true
+      },
+      {
+        "covariance": "tied",
+        "K": 4,
+        "BIC": 5401.104814676039,
+        "smallest_class": 27,
+        "converged": true
+      },
+      {
+        "covariance": "tied",
+        "K": 5,
+        "BIC": 5421.814571735448,
+        "smallest_class": 17,
+        "converged": true
+      },
+      {
+        "covariance": "full",
+        "K": 1,
+        "BIC": 5373.765573818037,
+        "smallest_class": 238,
+        "converged": true
+      },
+      {
+        "covariance": "full",
+        "K": 2,
+        "BIC": 5491.376786483142,
+        "smallest_class": 104,
+        "converged": true
+      },
+      {
+        "covariance": "full",
+        "K": 3,
+        "BIC": 5640.946992145367,
+        "smallest_class": 63,
+        "converged": true
+      },
+      {
+        "covariance": "full",
+        "K": 4,
+        "BIC": 5822.7202415377715,
+        "smallest_class": 46,
+        "converged": true
+      },
+      {
+        "covariance": "full",
+        "K": 5,
+        "BIC": 6015.275906414608,
+        "smallest_class": 18,
+        "converged": true
+      }
+    ],
+    "best": {
+      "spherical": {
+        "K": 4,
+        "BIC": 5427.197697407229,
+        "smallest_class": 19
+      },
+      "diag": {
+        "K": 3,
+        "BIC": 5346.382972760681,
+        "smallest_class": 53
+      },
+      "tied": {
+        "K": 3,
+        "BIC": 5364.491172037155,
+        "smallest_class": 77
+      },
+      "full": {
+        "K": 1,
+        "BIC": 5373.765573818037,
+        "smallest_class": 238
+      }
+    }
+  }
+}

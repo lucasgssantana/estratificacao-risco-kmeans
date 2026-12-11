@@ -1,0 +1,268 @@
+{
+  "replicates": 10000,
+  "seed": 20261118,
+  "scenarios": {
+    "main_22": {
+      "dimensions": [
+        "supressao",
+        "reavaliacao",
+        "acusacao",
+        "baixa_expressao",
+        "baixo_consenso",
+        "culpa_vergonha",
+        "desconexao_valores",
+        "descontrole",
+        "duracao",
+        "entorpecimento",
+        "incompreensibilidade",
+        "invalidacao",
+        "nao_aceitacao",
+        "racionalidade",
+        "visao_simplista",
+        "ruminacao",
+        "NonAcceptance",
+        "Goals",
+        "Impulse",
+        "Awareness",
+        "Strategies",
+        "Clarity"
+      ],
+      "observed": {
+        "k2": 0.2115522626198163,
+        "k3": 0.11926017304491016
+      },
+      "tests": {
+        "gaussian_k2": {
+          "exceedances": 132,
+          "replicates": 10000,
+          "p": 0.013298670132986702,
+          "p95": 0.20420375192263363,
+          "mc_ci95": [
+            0.011055729059488966,
+            0.015634266503412497
+          ],
+          "margin_over_p95": 0.007348510697182675
+        },
+        "gaussian_k3": {
+          "exceedances": 2608,
+          "replicates": 10000,
+          "p": 0.2608739126087391,
+          "p95": 0.12870122369650008,
+          "mc_ci95": [
+            0.2522150103692816,
+            0.26952449755002034
+          ],
+          "margin_over_p95": -0.009441050651589927
+        },
+        "copula_k2": {
+          "exceedances": 1455,
+          "replicates": 10000,
+          "p": 0.14558544145585442,
+          "p95": 0.21916897340206382,
+          "mc_ci95": [
+            0.13864305106678054,
+            0.15256408803568275
+          ],
+          "margin_over_p95": -0.0076167107822475155
+        },
+        "copula_k3": {
+          "exceedances": 5277,
+          "replicates": 10000,
+          "p": 0.5277472252774722,
+          "p95": 0.13411237454962968,
+          "mc_ci95": [
+            0.517858356686014,
+            0.5375255027296206
+          ],
+          "margin_over_p95": -0.014852201504719525
+        }
+      }
+    },
+    "alpha_ge_050_16": {
+      "dimensions": [
+        "supressao",
+        "reavaliacao",
+        "baixo_consenso",
+        "culpa_vergonha",
+        "descontrole",
+        "incompreensibilidade",
+        "invalidacao",
+        "racionalidade",
+        "visao_simplista",
+        "ruminacao",
+        "NonAcceptance",
+        "Goals",
+        "Impulse",
+        "Awareness",
+        "Strategies",
+        "Clarity"
+      ],
+      "observed": {
+        "k2": 0.25831310702425175,
+        "k3": 0.1401008403616023
+      },
+      "tests": {
+        "copula_k2": {
+          "exceedances": 209,
+          "replicates": 10000,
+          "p": 0.020997900209979003,
+          "p95": 0.2527600304817439,
+          "mc_ci95": [
+            0.01818648698401364,
+            0.023897299945367857
+          ],
+          "margin_over_p95": 0.005553076542507862
+        },
+        "copula_k3": {
+          "exceedances": 6354,
+          "replicates": 10000,
+          "p": 0.6354364563543645,
+          "p95": 0.1599148530487121,
+          "mc_ci95": [
+            0.6258779937902519,
+            0.6448430899699592
+          ],
+          "margin_over_p95": -0.019814012687109805
+        }
+      }
+    },
+    "less_factors_13": {
+      "dimensions": [
+        "supressao",
+        "reavaliacao",
+        "NonAcceptance",
+        "Goals",
+        "Impulse",
+        "Awareness",
+        "Strategies",
+        "Clarity",
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5"
+      ],
+      "observed": {
+        "k2": 0.2549502935112045,
+        "k3": 0.13204415475778924
+      },
+      "tests": {
+        "copula_k2": {
+          "exceedances": 354,
+          "replicates": 10000,
+          "p": 0.0354964503549645,
+          "p95": 0.2525154804285518,
+          "mc_ci95": [
+            0.03186407099442996,
+            0.03920971699753067
+          ],
+          "margin_over_p95": 0.002434813082652698
+        },
+        "copula_k3": {
+          "exceedances": 8835,
+          "replicates": 10000,
+          "p": 0.8835116488351165,
+          "p95": 0.15994380348794773,
+          "mc_ci95": [
+            0.8770500197503125,
+            0.889725686769883
+          ],
+          "margin_over_p95": -0.02789964873015849
+        }
+      }
+    },
+    "ders_erq_8": {
+      "dimensions": [
+        "supressao",
+        "reavaliacao",
+        "NonAcceptance",
+        "Goals",
+        "Impulse",
+        "Awareness",
+        "Strategies",
+        "Clarity"
+      ],
+      "observed": {
+        "k2": 0.31705803594233345,
+        "k3": 0.1788015187204112
+      },
+      "tests": {
+        "copula_k2": {
+          "exceedances": 119,
+          "replicates": 10000,
+          "p": 0.011998800119988001,
+          "p95": 0.30603541023295733,
+          "mc_ci95": [
+            0.009867770405247432,
+            0.014223426975849081
+          ],
+          "margin_over_p95": 0.011022625709376122
+        },
+        "copula_k3": {
+          "exceedances": 6522,
+          "replicates": 10000,
+          "p": 0.6522347765223477,
+          "p95": 0.20493908349769335,
+          "mc_ci95": [
+            0.6427719625598202,
+            0.66153932299949
+          ],
+          "margin_over_p95": -0.026137564777282157
+        }
+      }
+    },
+    "without_duration_21": {
+      "dimensions": [
+        "supressao",
+        "reavaliacao",
+        "acusacao",
+        "baixa_expressao",
+        "baixo_consenso",
+        "culpa_vergonha",
+        "desconexao_valores",
+        "descontrole",
+        "entorpecimento",
+        "incompreensibilidade",
+        "invalidacao",
+        "nao_aceitacao",
+        "racionalidade",
+        "visao_simplista",
+        "ruminacao",
+        "NonAcceptance",
+        "Goals",
+        "Impulse",
+        "Awareness",
+        "Strategies",
+        "Clarity"
+      ],
+      "observed": {
+        "k2": 0.21655380660762377,
+        "k3": 0.1205194912791118
+      },
+      "tests": {
+        "copula_k2": {
+          "exceedances": 1568,
+          "replicates": 10000,
+          "p": 0.1568843115688431,
+          "p95": 0.22488416495624036,
+          "mc_ci95": [
+            0.14972403835152134,
+            0.1640764407374113
+          ],
+          "margin_over_p95": -0.00833035834861659
+        },
+        "copula_k3": {
+          "exceedances": 6515,
+          "replicates": 10000,
+          "p": 0.6515348465153484,
+          "p95": 0.13840528237549501,
+          "mc_ci95": [
+            0.6420677945920447,
+            0.6608438992742846
+          ],
+          "margin_over_p95": -0.01788579109638322
+        }
+      }
+    }
+  }
+}

@@ -1,8 +1,11 @@
-# Ambiente do artigo auditado (9.2C)
--r auditoria/9_2C/requirements.txt
-
-# Dependências adicionais dos scripts históricos e da exportação de figuras e planilhas
+# Exact versions used to produce results/ (Python 3.12).
+numpy==2.3.5
+pandas==2.2.3
+scipy==1.17.0
+scikit-learn==1.8.0
+joblib==1.5.3
+threadpoolctl==3.6.0
 matplotlib==3.10.8
-openpyxl==3.1.5
-factor_analyzer>=0.5
-shap
+PyYAML==6.0.4
+# Only for prepare/build_private_supplement.py (reads the original survey export)
+xlrd==2.0.2

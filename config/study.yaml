@@ -1,0 +1,74 @@
+# Study configuration. Every analysis reads its constants from here.
+# Changing a value changes the results; the verification step will then fail
+# until the results are regenerated and the manifest is rewritten.
+
+study:
+  title: >-
+    Testing K-Means Profiles Against Realistic Null Models: Emotion Regulation,
+    Emotional Schemas, and DASS-21 Distress in a Brazilian Online Community Sample
+  n_complete: 238
+
+kmeans:
+  n_init: 10
+  init: k-means++
+  algorithm: lloyd
+  max_iter: 300
+  seed: 42
+  k_main: 2
+  k_supplementary: 3
+  k_curve_max: 10
+
+null_models:
+  replicates: 10000          # per null family and scenario
+  seed: 20261118             # same stream as the archived 2025 audit
+  jitter_cholesky: 1.0e-9
+
+mixtures:
+  k_range: [1, 5]
+  covariances: [spherical, diag, tied, full]
+  n_init_main: 10
+  reg_covar_main: 1.0e-6
+  n_init_sensitivity: 5
+  reg_covar_sensitivity: 1.0e-4
+
+stability:
+  bootstrap: 100
+  split_half: 200
+  seeds: 100
+  seed: 42
+
+imputation:
+  imputations: 5
+  max_iter: 10
+
+dass21:
+  multiplier: 2
+  moderate_or_above:          # conventional bands after doubling
+    depression: 14
+    anxiety: 10
+    stress: 19
+
+cross_validation:
+  folds: 5
+  repeats: 20
+  base_seed: 42
+  bootstrap: 2000
+  bootstrap_seed: 20261125
+
+screening:
+  min_seconds_per_item: 2.0     # Huang et al. (2012); a lower bound here (minute-resolution timestamps)
+  longstring_fraction: 0.5      # flag if the longest identical run covers >= half of an instrument
+  longstring_instruments: [ders, less]   # scales with reverse-keyed items; all-zero DASS answers are plausible
+  mahalanobis_alpha: 0.001
+  even_odd_min: 0.30
+  flags_to_exclude: 2           # exclude when at least this many indicators flag a participant
+
+detectability:
+  separations: [0.0, 0.5, 1.0, 1.5, 2.0, 2.5, 3.0, 3.5, 4.0, 5.0]   # Mahalanobis distance between latent groups
+  directions: [level, shape]   # level = along PC1; shape = along PC2 (orthogonal to severity)
+  datasets_per_cell: 100
+  null_replicates: 199
+  mixing_proportion: 0.433     # 103 / 238, as in the observed partition
+  seed: 20261211
+  quick_datasets_per_cell: 20
+  quick_null_replicates: 99

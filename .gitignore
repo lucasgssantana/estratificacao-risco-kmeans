@@ -1,11 +1,21 @@
+# Participant-level data never enters the repository.
+/private/
+/dados_privados/
+*.xls
+*.xlsx
+*.sav
+*.npy
+!results/null_distributions/*.npy
+BASE_ANONIMIZADA*.csv
+D22_scored.csv
+scored_238.csv
+supplement_n238.csv
+BANCO_DE_DADOS_REFORMADO.csv
+USP.CSV
+
+# Python
 __pycache__/
 *.py[cod]
 .venv/
-/outputs/9_2C/
-/dados_privados/
-BASE_ANONIMIZADA_n238_v2_faixas.csv
-D22_scored.csv
-scored_238.csv
-Z.npy
-BANCO_DE_DADOS_REFORMADO.csv
-USP.CSV
+venv*/
+.ipynb_checkpoints/

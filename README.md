@@ -1,51 +1,108 @@
-# Perfis de regulação emocional por K-Means
+<div align="center">
 
-Estudo transversal com 238 adultos. O agrupamento usa 22 dimensões de regulação emocional obtidas da DERS-36, do ERQ e da LESS-II. A DASS-21 fica fora da construção dos grupos e permite examinar sua associação com sintomas na mesma amostra. O projeto começou no MBA em Inteligência Artificial e Big Data do ICMC-USP.
+# Profiles or dimensions?
 
-## Resultados da edição 9.2C
+**Testing K-Means profiles against realistic null models: emotion regulation, emotional schemas
+and DASS-21 distress in a Brazilian online community sample**
 
-A solução descritiva de dois grupos tem 135 e 103 participantes. Na análise principal, a silhueta de K = 2 supera o percentil 95 do nulo gaussiano e fica abaixo do percentil 95 do nulo de cópula. A interpretação depende da distribuição de referência. Isso é compatível com uma organização dimensional. Demonstrar a existência de um contínuo ou de categorias naturais exigiria evidência adicional.
+[![License: MIT](https://img.shields.io/badge/license-MIT-1F3A5F)](LICENSE)
+[![Python 3.12](https://img.shields.io/badge/python-3.12-1F3A5F)](requirements.txt)
+[![Reproduction: verified](https://img.shields.io/badge/reproduction-SHA--256%20verified-D9822B)](#reproduce)
+[![Português](https://img.shields.io/badge/leia%20em-portugu%C3%AAs-5B6770)](LEIAME.md)
 
-| K | Nulo | Silhueta observada | Percentil 95 | Excedências em 10.000 | p de Monte Carlo |
-| --- | --- | ---: | ---: | ---: | ---: |
-| 2 | Gaussiano | 0,212 | 0,204 | 132 | 0,013 |
-| 2 | Cópula | 0,212 | 0,219 | 1.455 | 0,146 |
-| 3 | Gaussiano | 0,119 | 0,129 | 2.608 | 0,261 |
-| 3 | Cópula | 0,119 | 0,134 | 5.277 | 0,528 |
+<img src="results/figures/hero_severity_axis.svg" alt="Dot plot of 238 participants along the first principal component of 22 emotion-regulation dimensions. Lower-distress profile in blue on the left, higher-distress profile in amber on the right, separated by a single vertical K-Means boundary." width="100%">
 
-Calcula-se p = (b + 1)/(B + 1), com b igual ao número de silhuetas simuladas maiores ou iguais à observada, antes do arredondamento. As tabelas descritivas de K = 3 usam a partição depositada de 91/87/60. Na ordem anonimizada, o reajuste produz 91/88/59, com uma atribuição diferente (ARI = 0,98848).
+</div>
 
-A composição das dimensões também importa. Nas novas simulações de cópula para K = 2, os valores de p foram 0,0210 (C6a), 0,0355 (C6b), 0,0120 (C6c) e 0,1569 (C6d). Nos três primeiros cenários, a silhueta ultrapassou o P95 em 0,0024 a 0,0110. Para K = 3, os quatro valores de p excederam 0,05. No cenário restrito à DERS e ao ERQ, o BIC selecionou K = 4, 3, 2 e 1 nas covariâncias esférica, diagonal, compartilhada e plena, respectivamente.
+K-Means always returns groups, even when the data form a continuum. This repository
+asks whether two emotion-regulation "profiles" found in 238 Brazilian adults are
+more than a cut on a single severity axis, and answers with the tests that
+question needs: null models that preserve the shape of questionnaire scores,
+mixture models, stability checks, out-of-sample comparisons with continuous
+scores, and a simulation of what the design could have detected.
 
-| Análise | Resultado reproduzido |
-| --- | --- |
-| Estabilidade entre metades | ARI mediano de 0,763 em K = 2 e 0,642 em K = 3 (200 divisões). |
-| Imputação múltipla | Nas cinco imputações dos 263 elegíveis, ARI médio de 0,915 e 0,894 para K = 2 e 3, nos 238 casos comuns. |
-| DASS-21 | Ao menos uma subescala na faixa moderada ou superior em 64/135 e 98/103 participantes, nos perfis de menor e maior desregulação. OR = 21,74 (IC95% de 8,33 a 56,79). |
-| Modelo substituto | AUC de 0,992 nas probabilidades fora do treino e 1,000 na reaplicação do ajuste integral. O Random Forest tenta recuperar o rótulo de K-Means que deriva das mesmas respostas. |
-| Comparação com DERS contínua | Acrescentar o perfil ao modelo da DERS elevou a AUC para depressão em 0,0196 (IC95% de 0,0077 a 0,0333). Os ICs de ΔR² incluíram zero nos três desfechos. |
+## Key findings
 
-## Verificar ou recalcular
+|  | Result |
+|---|---|
+| **Profiles** | Two K-Means profiles (n = 135 and 103) differ strongly in DASS-21 distress (rank-biserial r = 0.64–0.68); 80–84% of the higher-distress profile reach the moderate band in each subscale, against 23–36% of the other. |
+| **Structure** | The silhouette (0.21) beats a Gaussian null (p = .013) but not a copula null that keeps the observed score distributions (p = .146). BIC never selects two classes. |
+| **One axis** | A cut on the first principal component reproduces all 238 assignments. As a continuous score, that component explains more out-of-sample variance in every outcome than the profile does (ΔR² = 0.14 for depression, corrected 95% CI 0.06–0.21). |
+| **Emotional schemas** | Adding the LESS-II total to the DERS raises out-of-sample R² for depression by 0.094 (corrected 95% CI 0.026–0.161). |
+| **What the test can see** | In simulated populations with the observed margins and correlations, latent groups that differ in overall severity are detected at least 90% of the time only from a separation of d = 3 (44% at d = 2.5, 7% or less at d ≤ 2). Groups that differ in pattern at equal severity are never recovered, up to d = 5. The observed silhouette equals the median for d ≈ 2: the data cannot tell a continuum from moderately separated groups. |
+| **Robustness** | No participant met the careless-responding rule; excluding the four with a single flag changes nothing (ARI = 1.00). The association holds within 2021 alone, in women and men, and shows no profile × gender interaction. |
 
-A conferência numérica usou Python 3.12.16, NumPy 2.3.5, pandas 2.2.3, SciPy 1.17.0 e scikit-learn 1.8.0. A partir da raiz do repositório, use um ambiente Python 3.12 e execute os comandos abaixo.
+Every number above is in [`results/`](results) and is regenerated by
+`reproduce.py`.
 
-```sh
-python -m pip install -r auditoria/9_2C/requirements.txt
-python auditoria/9_2C/reproduzir.py verificar
+## Repository
+
+```
+config/      study.yaml (every constant) · instruments.json (item keys) · inputs_sha256.json
+src/         erprofiles: data, models, statistics, cross-validation, screening, style
+analysis/    s01 partition → s02 null models → s03 mixtures → s04 stability → s05 distress
+             → s06 cross-validation → s07 screening → s08 detectability → s09 figures → s10 surrogate
+prepare/     builds the private timing and demographics file from the survey export
+results/     aggregated JSON, tables, figures, null distributions, MANIFEST.sha256
 ```
 
-Com os arquivos desta versão, qualquer pessoa pode conferir as assinaturas SHA-256, recontar os 12 vetores de silhuetas simuladas e comparar os 20 BICs da análise principal com a tabela de referência. Os vetores contêm estatísticas de simulações. O pequeno exemplo em Excel do TCC tem cinco linhas de exemplo e não corresponde à amostra do artigo.
-
-Para refazer as análises desde as respostas, o pesquisador autorizado deve reunir em uma pasta local as seis fontes listadas no manifesto de entradas. O programa valida seus nomes e assinaturas antes de iniciar. Recalcula 60.000 bases simuladas (120.000 ajustes de K-Means), a estabilidade, as misturas, as cinco imputações, as associações com a DASS-21, os controles R5/R5.1 e o modelo substituto. Compara sete saídas agregadas e os 12 vetores antes de gravar o resultado. [Manifesto das seis entradas](auditoria/9_2C/evidencias/fontes_privadas_sha256.json)
+## Reproduce
 
 ```sh
-python auditoria/9_2C/reproduzir.py recalcular --dados "CAMINHO_DAS_SEIS_FONTES" --jobs 4
+python -m venv .venv && . .venv/bin/activate      # Python 3.12
+pip install -r requirements.txt
+
+python reproduce.py verify      # anyone: checks every result file and recounts the p-values
+python reproduce.py figures     # anyone: redraws the figures from results/
 ```
 
-Os resultados ficam em `outputs/9_2C/`. A opção `--saida` permite indicar outra pasta nova. Os dados individuais permanecem sob acesso dos responsáveis pela pesquisa. [Registro da execução com as seis fontes](auditoria/9_2C/evidencias/conferencia_da_execucao.json)
+Rerunning the analyses needs the participant-level files, which stay with the
+research team (see [Data and privacy](#data-and-privacy)). With access:
 
-## Alcance da reprodução
+```sh
+python reproduce.py run --data PATH_TO_PRIVATE_FOLDER --jobs 4            # about 30 min on 2 cores
+python reproduce.py run --data PATH_TO_PRIVATE_FOLDER --quick             # smoke test, about 3 min
+```
 
-- Os quatro vetores da análise principal correspondem às distribuições arquivadas. Os oito vetores de C6 documentam a **nova execução**. As oito decisões a 5% coincidem com a tabela histórica. As contagens diferem e os vetores históricos de C6 permanecem indisponíveis. [Contagens históricas para comparação](auditoria/9_2C/referencia/sensibilidades_C6_arquivadas.csv)
-- O novo ajuste de Random Forest gerou o ranking agregado dos 74 itens. A reprodução ponto a ponto da Figura 5 da rodada R4 depende do ajuste histórico. [Métricas e ranking do modelo reestimado](auditoria/9_2C/evidencias/rf.json)
-- As análises históricas do TCC e do primeiro manuscrito continuam em `src/`. A rotina `src/pipeline_paper.py` usa 1.000 réplicas e a configuração antiga dos nulos. O BLRT pertence àquela investigação. O comando `recalcular` acima executa o protocolo da 9.2C.
+The run refuses to start unless every input matches its SHA-256 in
+`config/inputs_sha256.json`, and it writes results only.
+
+## Methods at a glance
+
+| Step | Question | Method |
+|---|---|---|
+| s01 | What does the partition look like? | K-Means (k-means++, 10 starts, seed 42) on 22 standardised dimensions of the DERS-36, ERQ and LESS-II; internal indices; PCA |
+| s02 | More structure than a continuum? | Silhouette against 10 000 Gaussian and 10 000 Gaussian-copula data sets; four variable-composition scenarios |
+| s03 | Does a likelihood model want two classes? | Gaussian mixtures, K = 1–5, four covariance structures, BIC |
+| s04 | How stable is it? | Bootstrap, split halves (with and without separate standardisation), seeds, five multiple imputations |
+| s05 | Do the profiles track distress? | Mann–Whitney, conventional DASS-21 bands, adjusted regressions, gender and period checks |
+| s06 | Do profiles add information out of sample? | 5-fold × 20 cross-validation, all steps refitted within folds, Nadeau–Bengio corrected intervals |
+| s07 | Careless responding? | Speed, longstring, Mahalanobis distance, even-odd consistency; reanalysis |
+| s08 | What could the design detect? | Simulated latent groups with the observed margins and correlations, through the full procedure |
+| s10 | Which items drive assignment? | Random forest on the 74 items (descriptive; circular by design) |
+
+## Data and privacy
+
+No participant-level data are in this repository. The analyses read six files
+held by the research team, plus one derived file with response times and coded
+demographics; all are identified by SHA-256 digests. Results and figures are
+group-level summaries, and the dot plot above is drawn from bin counts. Data were
+collected online with informed consent; the study's ethics approval and the
+authorisation for secondary use are reported in the article. See
+[SECURITY.md](SECURITY.md) for how to request access.
+
+## Versions
+
+[CHANGELOG.md](CHANGELOG.md). Version 1.0.0 is the code of the author's MBA monograph
+(ICMC, University of São Paulo, 2026), published when the repository was called
+`estratificacao-risco-kmeans`; it stays in the Git history and on Zenodo. Version 2.0.0
+is the reproduction package of the article.
+
+## Citation
+
+See [CITATION.cff](CITATION.cff), or use GitHub's "Cite this repository" button.
+
+## License
+
+MIT, for the code. The questionnaires belong to their authors and are not
+redistributed here.

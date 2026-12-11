@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite the article and this repository."
+title: "Testing K-Means Profiles Against Realistic Null Models: reproduction package"
+type: software
+authors:
+  - family-names: "Santana"
+    given-names: "Lucas Gabriel Silva de"
+version: "2.0.0"
+date-released: "2026-12-11"
+license: MIT
+repository-code: "https://github.com/lucasgssantana/kmeans-null-models-emotion-regulation"
+keywords:
+  - emotion regulation
+  - emotional schemas
+  - K-Means
+  - null models
+  - DASS-21
+  - reproducibility
+preferred-citation:
+  type: article
+  title: "Testing K-Means Profiles Against Realistic Null Models: Emotion Regulation, Emotional Schemas, and DASS-21 Distress in a Brazilian Online Community Sample"
+  authors:
+    - family-names: "Santana"
+      given-names: "Lucas Gabriel Silva de"
+  status: submitted
+references:
+  - type: thesis
+    title: "Estratificação de risco e fenotipagem exploratória baseada em indicadores psicométricos via aprendizado de máquina não supervisionado: uma abordagem centrada em regulação emocional e esquemas emocionais"
+    authors:
+      - family-names: "Santana"
+        given-names: "Lucas Gabriel Silva de"
+    thesis-type: "Specialization monograph (MBA in Artificial Intelligence and Big Data)"
+    institution:
+      name: "Instituto de Ciências Matemáticas e de Computação, Universidade de São Paulo"
+    year: 2026

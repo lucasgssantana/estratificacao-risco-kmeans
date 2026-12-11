@@ -1,0 +1,4 @@
+outcome,lower_mean,lower_sd,higher_mean,higher_sd,r_rb,pct_moderate_lower,pct_moderate_higher,odds_ratio,interaction_b,interaction_p_hc3
+depression,9.0519,7.822,23.0291,11.1068,0.6827,22.963,80.5825,13.9226,2.792,0.3933
+anxiety,7.9407,7.1943,20.4854,11.3257,0.6414,35.5556,79.6117,7.0774,4.4117,0.1582
+stress,15.2444,8.5024,27.6505,9.1584,0.6719,30.3704,83.4951,11.5983,0.5604,0.8614

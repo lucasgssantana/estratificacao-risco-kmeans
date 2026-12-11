@@ -1,0 +1,28 @@
+{
+  "environment": {
+    "python": "3.12.3",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scipy": "1.17.0",
+    "scikit_learn": "1.8.0"
+  },
+  "inputs_sha256": {
+    "BASE_ANONIMIZADA_n238_v2_faixas.csv": "b793b1ab4494237c16a53517e7f2ca76acb5290875636df85aeb2ee048f0f505",
+    "D22_scored.csv": "4da0a46b002706645024b347e4c098cad5c0ac935fbd596e718b19be98c7a3c4",
+    "scored_238.csv": "bc7a6b34c6360949d6e6a655481f0abddd694154caaacc851f685c71587941ec",
+    "Z.npy": "1021366daae1cf375d33b81422b2d859cc6155c3e6cfa506dcdab90c3baaa2c2",
+    "supplement_n238.csv": "11ba94f89281f0d86b6c99667de9eca4eb8520671884838d8442f7ad51057dc5"
+  },
+  "quick": false,
+  "steps": [
+    "partition",
+    "nulls",
+    "mixtures",
+    "stability",
+    "distress",
+    "cv",
+    "screening",
+    "detectability",
+    "surrogate"
+  ]
+}

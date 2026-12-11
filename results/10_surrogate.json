@@ -1,0 +1,81 @@
+{
+  "out_of_fold_auc": 0.9892484717727437,
+  "out_of_fold_accuracy": 0.9369747899159664,
+  "top_items": [
+    {
+      "item": "less_7",
+      "gini_percent": 7.746208598535357,
+      "permutation_auc_drop": 3.3306690738754695e-17
+    },
+    {
+      "item": "less_10",
+      "gini_percent": 5.2868435752853635,
+      "permutation_auc_drop": 1.6653345369377347e-17
+    },
+    {
+      "item": "less_3",
+      "gini_percent": 5.169081475170999,
+      "permutation_auc_drop": 3.8857805861880476e-17
+    },
+    {
+      "item": "less_17",
+      "gini_percent": 4.80258209499041,
+      "permutation_auc_drop": 0.0
+    },
+    {
+      "item": "ders_9",
+      "gini_percent": 3.8717830674537788,
+      "permutation_auc_drop": 5.551115123125783e-18
+    },
+    {
+      "item": "ders_15",
+      "gini_percent": 3.802349312045687,
+      "permutation_auc_drop": 5.551115123125783e-18
+    },
+    {
+      "item": "less_12",
+      "gini_percent": 3.7333183597371375,
+      "permutation_auc_drop": 1.6653345369377347e-17
+    },
+    {
+      "item": "ders_31",
+      "gini_percent": 3.544139843864263,
+      "permutation_auc_drop": 5.551115123125783e-18
+    },
+    {
+      "item": "ders_23",
+      "gini_percent": 3.426666447891527,
+      "permutation_auc_drop": 1.6653345369377347e-17
+    },
+    {
+      "item": "less_16",
+      "gini_percent": 3.3973840421663013,
+      "permutation_auc_drop": 2.2204460492503132e-17
+    },
+    {
+      "item": "ders_30",
+      "gini_percent": 2.827408619992452,
+      "permutation_auc_drop": 0.0
+    },
+    {
+      "item": "less_24",
+      "gini_percent": 2.764579854221833,
+      "permutation_auc_drop": 1.1102230246251566e-17
+    },
+    {
+      "item": "ders_7",
+      "gini_percent": 2.6021357786526726,
+      "permutation_auc_drop": 1.1102230246251566e-17
+    },
+    {
+      "item": "ders_16",
+      "gini_percent": 2.251836742285108,
+      "permutation_auc_drop": 5.551115123125783e-18
+    },
+    {
+      "item": "ders_3",
+      "gini_percent": 2.0676164965669472,
+      "permutation_auc_drop": 5.551115123125783e-18
+    }
+  ]
+}

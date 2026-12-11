@@ -1,0 +1,232 @@
+{
+  "datasets_per_cell": 100,
+  "null_replicates": 199,
+  "mixing_proportion": 0.433,
+  "eigenvalues_used": {
+    "level": 7.802750756502869,
+    "shape": 1.9644218113002667
+  },
+  "cells": [
+    {
+      "direction": "level",
+      "d": 0.0,
+      "between_share_of_axis_variance": 0.0,
+      "detection_rate": 0.0,
+      "detection_rate_mc_se": 0.0,
+      "median_silhouette": 0.19559591083416597,
+      "median_ARI_true_vs_kmeans": -0.0019689755600257267,
+      "q25_ARI": -0.003650465867807884,
+      "q75_ARI": 0.0005413452381253004
+    },
+    {
+      "direction": "level",
+      "d": 0.5,
+      "between_share_of_axis_variance": 0.05782837448778251,
+      "detection_rate": 0.0,
+      "detection_rate_mc_se": 0.0,
+      "median_silhouette": 0.19503368880386937,
+      "median_ARI_true_vs_kmeans": 0.04014147940741694,
+      "q25_ARI": 0.02690817939579085,
+      "q75_ARI": 0.0605771389804399
+    },
+    {
+      "direction": "level",
+      "d": 1.0,
+      "between_share_of_axis_variance": 0.1971166854407548,
+      "detection_rate": 0.02,
+      "detection_rate_mc_se": 0.014,
+      "median_silhouette": 0.19401692529407527,
+      "median_ARI_true_vs_kmeans": 0.14587479628557484,
+      "q25_ARI": 0.12035929640317454,
+      "q75_ARI": 0.1659987757295253
+    },
+    {
+      "direction": "level",
+      "d": 1.5,
+      "between_share_of_axis_variance": 0.355836020973335,
+      "detection_rate": 0.01,
+      "detection_rate_mc_se": 0.0099498743710662,
+      "median_silhouette": 0.20053649763153625,
+      "median_ARI_true_vs_kmeans": 0.2953004345021748,
+      "q25_ARI": 0.24891322352343623,
+      "q75_ARI": 0.3333064104342785
+    },
+    {
+      "direction": "level",
+      "d": 2.0,
+      "between_share_of_axis_variance": 0.49547033264650026,
+      "detection_rate": 0.07,
+      "detection_rate_mc_se": 0.02551470164434615,
+      "median_silhouette": 0.21000573214560236,
+      "median_ARI_true_vs_kmeans": 0.4609913866384039,
+      "q25_ARI": 0.4162504860543407,
+      "q75_ARI": 0.49604656987353446
+    },
+    {
+      "direction": "level",
+      "d": 2.5,
+      "between_share_of_axis_variance": 0.6054361040760916,
+      "detection_rate": 0.44,
+      "detection_rate_mc_se": 0.04963869458396343,
+      "median_silhouette": 0.21831535698851737,
+      "median_ARI_true_vs_kmeans": 0.6222785087347737,
+      "q25_ARI": 0.5828051901984366,
+      "q75_ARI": 0.6628864845183065
+    },
+    {
+      "direction": "level",
+      "d": 3.0,
+      "between_share_of_axis_variance": 0.6884345988392943,
+      "detection_rate": 0.92,
+      "detection_rate_mc_se": 0.027129319932501065,
+      "median_silhouette": 0.231270567921741,
+      "median_ARI_true_vs_kmeans": 0.748124223344012,
+      "q25_ARI": 0.7191475879836335,
+      "q75_ARI": 0.7925048256161626
+    },
+    {
+      "direction": "level",
+      "d": 3.5,
+      "between_share_of_axis_variance": 0.7504684798333928,
+      "detection_rate": 1.0,
+      "detection_rate_mc_se": 0.0,
+      "median_silhouette": 0.24330466561276007,
+      "median_ARI_true_vs_kmeans": 0.8383050864031181,
+      "q25_ARI": 0.8076615027768876,
+      "q75_ARI": 0.8853053366820751
+    },
+    {
+      "direction": "level",
+      "d": 4.0,
+      "between_share_of_axis_variance": 0.7970851690361708,
+      "detection_rate": 1.0,
+      "detection_rate_mc_se": 0.0,
+      "median_silhouette": 0.2524434354509636,
+      "median_ARI_true_vs_kmeans": 0.9012679257650719,
+      "q25_ARI": 0.8852924111816571,
+      "q75_ARI": 0.9336029883527374
+    },
+    {
+      "direction": "level",
+      "d": 5.0,
+      "between_share_of_axis_variance": 0.8599003190770232,
+      "detection_rate": 1.0,
+      "detection_rate_mc_se": 0.0,
+      "median_silhouette": 0.2724827686848898,
+      "median_ARI_true_vs_kmeans": 0.9665238680676139,
+      "q25_ARI": 0.9665196327040265,
+      "q75_ARI": 0.9831905282523409
+    },
+    {
+      "direction": "shape",
+      "d": 0.0,
+      "between_share_of_axis_variance": 0.0,
+      "detection_rate": 0.0,
+      "detection_rate_mc_se": 0.0,
+      "median_silhouette": 0.19201701452232,
+      "median_ARI_true_vs_kmeans": -0.003042653243943613,
+      "q25_ARI": -0.003990175502372955,
+      "q75_ARI": 0.0002583581965755997
+    },
+    {
+      "direction": "shape",
+      "d": 0.5,
+      "between_share_of_axis_variance": 0.05782837448778251,
+      "detection_rate": 0.0,
+      "detection_rate_mc_se": 0.0,
+      "median_silhouette": 0.1918939311156134,
+      "median_ARI_true_vs_kmeans": -0.0016600563757281916,
+      "q25_ARI": -0.0038520961131038784,
+      "q75_ARI": 0.002864644268525989
+    },
+    {
+      "direction": "shape",
+      "d": 1.0,
+      "between_share_of_axis_variance": 0.1971166854407548,
+      "detection_rate": 0.0,
+      "detection_rate_mc_se": 0.0,
+      "median_silhouette": 0.19130394639175965,
+      "median_ARI_true_vs_kmeans": -0.0024272327054010593,
+      "q25_ARI": -0.003843555026730137,
+      "q75_ARI": 0.0015271270076487643
+    },
+    {
+      "direction": "shape",
+      "d": 1.5,
+      "between_share_of_axis_variance": 0.355836020973335,
+      "detection_rate": 0.02,
+      "detection_rate_mc_se": 0.014,
+      "median_silhouette": 0.19358176799304655,
+      "median_ARI_true_vs_kmeans": -0.0017907374524901544,
+      "q25_ARI": -0.003889622901760812,
+      "q75_ARI": 0.004415839454827662
+    },
+    {
+      "direction": "shape",
+      "d": 2.0,
+      "between_share_of_axis_variance": 0.49547033264650026,
+      "detection_rate": 0.0,
+      "detection_rate_mc_se": 0.0,
+      "median_silhouette": 0.19556906365447432,
+      "median_ARI_true_vs_kmeans": -0.00113093419145668,
+      "q25_ARI": -0.003709628070082888,
+      "q75_ARI": 0.0040615585492860245
+    },
+    {
+      "direction": "shape",
+      "d": 2.5,
+      "between_share_of_axis_variance": 0.6054361040760916,
+      "detection_rate": 0.01,
+      "detection_rate_mc_se": 0.0099498743710662,
+      "median_silhouette": 0.19457253655283901,
+      "median_ARI_true_vs_kmeans": -0.0016323418450466896,
+      "q25_ARI": -0.0035411242250843046,
+      "q75_ARI": 0.0027345600738802635
+    },
+    {
+      "direction": "shape",
+      "d": 3.0,
+      "between_share_of_axis_variance": 0.6884345988392943,
+      "detection_rate": 0.0,
+      "detection_rate_mc_se": 0.0,
+      "median_silhouette": 0.19266036024080635,
+      "median_ARI_true_vs_kmeans": -0.0006956532008171332,
+      "q25_ARI": -0.0035856420194096883,
+      "q75_ARI": 0.006294966605433381
+    },
+    {
+      "direction": "shape",
+      "d": 3.5,
+      "between_share_of_axis_variance": 0.7504684798333928,
+      "detection_rate": 0.0,
+      "detection_rate_mc_se": 0.0,
+      "median_silhouette": 0.19041454955080572,
+      "median_ARI_true_vs_kmeans": -0.0014360693578178135,
+      "q25_ARI": -0.00356481651254881,
+      "q75_ARI": 0.004330245344972696
+    },
+    {
+      "direction": "shape",
+      "d": 4.0,
+      "between_share_of_axis_variance": 0.7970851690361708,
+      "detection_rate": 0.0,
+      "detection_rate_mc_se": 0.0,
+      "median_silhouette": 0.19295691630969664,
+      "median_ARI_true_vs_kmeans": -0.001022087071698785,
+      "q25_ARI": -0.003531100718521052,
+      "q75_ARI": 0.0040536500311918735
+    },
+    {
+      "direction": "shape",
+      "d": 5.0,
+      "between_share_of_axis_variance": 0.8599003190770232,
+      "detection_rate": 0.0,
+      "detection_rate_mc_se": 0.0,
+      "median_silhouette": 0.19132831880149287,
+      "median_ARI_true_vs_kmeans": -0.0007886114718361562,
+      "q25_ARI": -0.0033123145529048745,
+      "q75_ARI": 0.004330245344972696
+    }
+  ],
+  "benchmark_split_of_one_normal_d": 2.6249377834298477
+}

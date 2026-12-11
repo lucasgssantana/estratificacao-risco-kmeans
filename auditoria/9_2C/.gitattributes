@@ -1,5 +1,0 @@
-# Os checksums registram os bytes originais do protocolo e das evidências.
-analises/** -text
-evidencias/** -text
-referencia/** -text
-evidencias/nulos/protocol_r02.json whitespace=cr-at-eol

@@ -1,0 +1,75 @@
+{
+  "_note": "Item keys for scoring. Item numbers follow the order in which the instruments were administered. Column names keep the original data-file identifiers; 'label' is the English name used in tables and figures.",
+  "ders": {
+    "items": 36,
+    "scale": [1, 5],
+    "reverse": [1, 2, 6, 7, 8, 10, 17, 20, 22, 24, 34],
+    "aggregate": "sum",
+    "subscales": {
+      "NonAcceptance": {"items": [11, 12, 21, 23, 25, 29], "label": "Non-acceptance (DERS)"},
+      "Goals":         {"items": [13, 18, 20, 26, 33],     "label": "Goals (DERS)"},
+      "Impulse":       {"items": [3, 14, 19, 24, 27, 32],  "label": "Impulse (DERS)"},
+      "Awareness":     {"items": [2, 6, 8, 10, 17, 34],    "label": "Awareness (DERS)"},
+      "Strategies":    {"items": [15, 16, 22, 28, 30, 31, 35, 36], "label": "Strategies (DERS)"},
+      "Clarity":       {"items": [1, 4, 5, 7, 9],          "label": "Clarity (DERS)"}
+    }
+  },
+  "eqr": {
+    "items": 10,
+    "scale": [1, 7],
+    "reverse": [],
+    "aggregate": "mean",
+    "subscales": {
+      "reavaliacao": {"items": [1, 3, 5, 7, 8, 10], "label": "Reappraisal (ERQ)"},
+      "supressao":   {"items": [2, 4, 6, 9],        "label": "Suppression (ERQ)"}
+    }
+  },
+  "less": {
+    "items": 28,
+    "scale": [1, 6],
+    "reverse": [4, 6, 14, 15, 19, 24, 25, 26],
+    "aggregate": "mean",
+    "subscales": {
+      "acusacao":             {"items": [8, 21],  "label": "Blame"},
+      "baixa_expressao":      {"items": [4, 15],  "label": "Low expression"},
+      "baixo_consenso":       {"items": [1, 25],  "label": "Low consensus"},
+      "culpa_vergonha":       {"items": [2, 10],  "label": "Guilt/shame"},
+      "desconexao_valores":   {"items": [14, 26], "label": "Disconnection from values"},
+      "descontrole":          {"items": [5, 17],  "label": "Loss of control"},
+      "duracao":              {"items": [9, 19],  "label": "Duration"},
+      "entorpecimento":       {"items": [11, 20], "label": "Numbness"},
+      "incompreensibilidade": {"items": [3, 7],   "label": "Incomprehensibility"},
+      "invalidacao":          {"items": [6, 12],  "label": "Invalidation"},
+      "nao_aceitacao":        {"items": [24, 18], "label": "Non-acceptance of feelings"},
+      "racionalidade":        {"items": [13, 27], "label": "Rationality"},
+      "visao_simplista":      {"items": [23, 28], "label": "Simplistic view"},
+      "ruminacao":            {"items": [22, 16], "label": "Rumination"}
+    },
+    "empirical_factors": {
+      "_source": "Exploratory factor analysis in the same sample (Santana, 2024). Factor 5 reverses raw items 1, 8 and 12 before averaging.",
+      "F1": [3, 5, 7, 9, 10, 16, 17, 20, 22],
+      "F2": [14, 21, 23, 26, 28],
+      "F3": [11, 13, 27],
+      "F4": [2, 18, 19],
+      "F5": [1, 4, 6, 8, 12, 15, 24, 25],
+      "F5_reverse_raw": [1, 8, 12]
+    }
+  },
+  "dass": {
+    "items": 21,
+    "scale": [0, 3],
+    "subscales": {
+      "depressao": {"items": [3, 5, 10, 13, 16, 17, 21], "label": "Depression"},
+      "ansiedade": {"items": [2, 4, 7, 9, 15, 19, 20],   "label": "Anxiety"},
+      "estresse":  {"items": [1, 6, 8, 11, 12, 14, 18],  "label": "Stress"}
+    }
+  },
+  "clustering_dimensions": [
+    "supressao", "reavaliacao", "acusacao", "baixa_expressao", "baixo_consenso",
+    "culpa_vergonha", "desconexao_valores", "descontrole", "duracao", "entorpecimento",
+    "incompreensibilidade", "invalidacao", "nao_aceitacao", "racionalidade",
+    "visao_simplista", "ruminacao", "NonAcceptance", "Goals", "Impulse", "Awareness",
+    "Strategies", "Clarity"
+  ],
+  "administration_order": ["ders", "eqr", "less", "dass"]
+}
